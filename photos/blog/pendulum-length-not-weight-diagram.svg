@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="左邊是直覺：以為重的擺錘擺得比較快。右邊是實際：同樣 50 公分的線，吊一顆螺帽和吊三顆，10 趟都是 14.2 秒。下方比較三種繩長的週期。">
+  <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+
+  <!-- 中線 -->
+  <line x1="400" y1="18" x2="400" y2="312" stroke="#585B63" stroke-width="1" stroke-dasharray="5 5"/>
+  <line x1="24" y1="324" x2="776" y2="324" stroke="#585B63" stroke-width="1"/>
+
+  <!-- 左標題 -->
+  <text x="30" y="36" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="19" font-weight="700" fill="#F2803C">一般會以為</text>
+  <text x="30" y="58" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" fill="#585B63">擺錘比較重，來回一趟比較快</text>
+
+  <!-- 右標題 -->
+  <text x="430" y="36" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="19" font-weight="700" fill="#2F7DE1">實際上是</text>
+  <text x="430" y="58" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" fill="#585B63">兩邊同步擺動，秒數完全一樣</text>
+
+  <!-- ===== 左：直覺 ===== -->
+  <line x1="60" y1="82" x2="350" y2="82" stroke="#585B63" stroke-width="4"/>
+  <line x1="130" y1="82" x2="130" y2="248" stroke="#585B63" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="280" y1="82" x2="280" y2="248" stroke="#585B63" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="130" y1="82" x2="67" y2="218" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="280" y1="82" x2="217" y2="218" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="130" cy="82" r="3.5" fill="#FFFFFF"/>
+  <circle cx="280" cy="82" r="3.5" fill="#FFFFFF"/>
+  <circle cx="67" cy="218" r="9" fill="#2F7DE1"/>
+  <circle cx="217" cy="218" r="18" fill="#F2803C"/>
+  <text x="67" y="248" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63" text-anchor="middle">1 顆螺帽</text>
+  <text x="217" y="256" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63" text-anchor="middle">3 顆螺帽</text>
+  <path d="M 92 196 L 122 182" stroke="#2F7DE1" stroke-width="2" fill="none"/>
+  <path d="M 122 182 l -9 0 l 5 6 z" fill="#2F7DE1"/>
+  <path d="M 243 190 L 318 156" stroke="#F2803C" stroke-width="3" fill="none"/>
+  <path d="M 318 156 l -12 0 l 6 8 z" fill="#F2803C"/>
+  <text x="330" y="150" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" font-weight="700" fill="#F2803C" text-anchor="end">衝得比較猛？</text>
+  <text x="205" y="288" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">「重的那邊應該先回來」</text>
+
+  <!-- ===== 右：實際 ===== -->
+  <line x1="460" y1="82" x2="750" y2="82" stroke="#585B63" stroke-width="4"/>
+  <line x1="530" y1="82" x2="530" y2="248" stroke="#585B63" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="680" y1="82" x2="680" y2="248" stroke="#585B63" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="530" y1="82" x2="467" y2="218" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="680" y1="82" x2="617" y2="218" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="530" cy="82" r="3.5" fill="#FFFFFF"/>
+  <circle cx="680" cy="82" r="3.5" fill="#FFFFFF"/>
+  <circle cx="467" cy="218" r="9" fill="#2F7DE1"/>
+  <circle cx="617" cy="218" r="18" fill="#F2803C"/>
+  <line x1="467" y1="218" x2="617" y2="218" stroke="#9A8DFF" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="542" y="201" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="12" fill="#9A8DFF" text-anchor="middle">同一瞬間，同樣位置</text>
+  <text x="467" y="248" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63" text-anchor="middle">1 顆螺帽</text>
+  <text x="617" y="256" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63" text-anchor="middle">3 顆螺帽</text>
+  <rect x="432" y="266" width="140" height="30" rx="6" fill="none" stroke="#2F7DE1" stroke-width="1.5"/>
+  <text x="502" y="286" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">10 趟 14.2 秒</text>
+  <rect x="588" y="266" width="140" height="30" rx="6" fill="none" stroke="#F2803C" stroke-width="1.5"/>
+  <text x="658" y="286" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">10 趟 14.2 秒</text>
+
+  <!-- ===== 下：繩長才是唯一的旋鈕 ===== -->
+  <text x="30" y="348" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">唯一會改變秒數的，是繩子長度（g 取 9.8）</text>
+  <text x="30" y="374" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63">繩長 25 公分</text>
+  <rect x="150" y="364" width="50" height="12" rx="3" fill="#2F7DE1"/>
+  <text x="362" y="374" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#FFFFFF">一趟 1.00 秒</text>
+  <text x="30" y="402" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63">繩長 50 公分</text>
+  <rect x="150" y="392" width="100" height="12" rx="3" fill="#2F7DE1"/>
+  <text x="362" y="402" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#FFFFFF">一趟 1.42 秒</text>
+  <text x="30" y="430" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63">繩長 100 公分</text>
+  <rect x="150" y="420" width="200" height="12" rx="3" fill="#2F7DE1"/>
+  <text x="362" y="430" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#FFFFFF">一趟 2.01 秒</text>
+  <line x1="470" y1="362" x2="470" y2="432" stroke="#9A8DFF" stroke-width="1.5"/>
+  <text x="490" y="382" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" font-weight="700" fill="#9A8DFF">長度拉到 4 倍</text>
+  <text x="490" y="406" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" font-weight="700" fill="#9A8DFF">秒數只變 2 倍</text>
+  <text x="490" y="428" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63">因為公式裡開了根號，長度要先開根號</text>
+</svg>

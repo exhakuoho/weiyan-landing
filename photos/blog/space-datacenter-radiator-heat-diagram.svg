@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="左右對照：左邊是以為太空等於免費冷氣房，右邊是真空裡導熱與對流都被切斷，只剩輻射">
+ <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+ <g font-family="system-ui, 'Noto Sans TC', sans-serif" text-anchor="middle">
+
+  <text x="200" y="34" font-size="20" fill="#FFFFFF">一般人以為</text>
+  <text x="600" y="34" font-size="20" fill="#FFFFFF">實際上</text>
+  <line x1="400" y1="50" x2="400" y2="392" stroke="#585B63" stroke-width="1" stroke-dasharray="6 6"/>
+
+  <text x="200" y="74" font-size="15" fill="#585B63">太空零下 270 度</text>
+  <rect x="160" y="150" width="80" height="70" rx="6" fill="#2F7DE1"/>
+  <text x="200" y="192" font-size="16" fill="#FFFFFF">電腦</text>
+  <g stroke="#F2803C" stroke-width="2.5" fill="none">
+   <path d="M200 144 L200 112"/><path d="M194 120 L200 110 L206 120"/>
+   <path d="M154 185 L112 185"/><path d="M122 179 L110 185 L122 191"/>
+   <path d="M246 185 L288 185"/><path d="M278 179 L290 185 L278 191"/>
+   <path d="M200 226 L200 258"/><path d="M194 250 L200 260 L206 250"/>
+  </g>
+  <text x="200" y="296" font-size="17" fill="#FFFFFF">熱自動被帶走</text>
+  <text x="200" y="322" font-size="15" fill="#585B63">＝免費冷氣房</text>
+  <text x="200" y="358" font-size="13" fill="#585B63">（直覺的想法）</text>
+
+  <text x="600" y="74" font-size="14" fill="#585B63">真空：熱沒有東西可以傳進去</text>
+  <rect x="560" y="155" width="80" height="60" rx="6" fill="#2F7DE1"/>
+  <text x="600" y="191" font-size="16" fill="#FFFFFF">電腦</text>
+  <rect x="505" y="140" width="22" height="90" rx="3" fill="#F2803C"/>
+  <rect x="673" y="140" width="22" height="90" rx="3" fill="#F2803C"/>
+  <line x1="558" y1="185" x2="529" y2="185" stroke="#585B63" stroke-width="2"/>
+  <line x1="642" y1="185" x2="671" y2="185" stroke="#585B63" stroke-width="2"/>
+  <g stroke="#F2803C" stroke-width="2" fill="none" opacity="0.85">
+   <path d="M499 152 A 38 38 0 0 0 499 218"/>
+   <path d="M488 146 A 46 46 0 0 0 488 224"/>
+   <path d="M477 140 A 54 54 0 0 0 477 230"/>
+   <path d="M701 152 A 38 38 0 0 1 701 218"/>
+   <path d="M712 146 A 46 46 0 0 1 712 224"/>
+   <path d="M723 140 A 54 54 0 0 1 723 230"/>
+  </g>
+  <text x="600" y="268" font-size="14" fill="#585B63">✗ 導熱：沒有物質接觸</text>
+  <text x="600" y="291" font-size="14" fill="#585B63">✗ 對流：沒有空氣流動</text>
+  <text x="600" y="314" font-size="14" fill="#F2803C">✓ 輻射：只能發紅外線</text>
+  <text x="600" y="350" font-size="15" fill="#FFFFFF">20°C 雙面板：633 瓦／平方公尺</text>
+  <text x="600" y="376" font-size="14" fill="#9A8DFF">1 MW 要約 1,600 m²，一座冰球場</text>
+
+  <text x="400" y="424" font-size="17" fill="#9A8DFF">溫度低不等於散熱快：有沒有介質才是關鍵</text>
+ </g>
+</svg>

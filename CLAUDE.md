@@ -235,6 +235,17 @@ Math.round(n.getBoundingClientRect().left - l.getBoundingClientRect().right)
   2. `index.html` 的 `renderVals()`（`isXxx` 旗標 ＋ `goXxx` 跳轉）與 `_syncHead()`
   3. `_worker.js` 的 `ROUTE_META`（沒寫就只有通用 SEO 文案）
 
+### 人形機器人的四個子課程頁（2026-12-03 新增）
+
+`/humanoid` 是人形機器人總覽，底下四頁各是一門 PANDA 課程：`/pandabuild`（組裝）、
+`/pandamotion`（動作程式）、`/pandasense`（感測與遙控）、`/pandavision`（AI 視覺）。
+它們不佔導覽列，從 `/humanoid` 的四張卡片進入。寫法與其他課程頁相同（純 HTML）。
+
+- 內容依據：`01_課程體系/自研發教案教材/九軸人形機器人/` 的 `1151117_9軸機器人組裝教學`
+  與 `v4_9軸(熊貓機器人)/程式/`。照片影片在 `photos/courses/panda/`、`videos/courses/panda/`。
+- **年級、堂數、費用、上課時間都還沒定案**，頁面只寫「用 LINE 問我們」。定案前不要自己填。
+- `九軸人形機器人/影片/` 的 24 支上課側拍有同學正臉，**沒有用在網站上**；要用先取得同意。
+
 ### 課程頁的照片來源
 
 `photos/courses/` 底下：

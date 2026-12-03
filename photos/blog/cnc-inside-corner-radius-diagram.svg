@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+ <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+ <text x="400" y="36" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="23" fill="#FFFFFF">畫直角的內角，銑出來為什麼一定是圓的？</text>
+ <line x1="400" y1="58" x2="400" y2="392" stroke="#585B63" stroke-width="1" stroke-dasharray="5 6"/>
+
+ <text x="200" y="82" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="19" fill="#F2803C">一般人以為</text>
+ <text x="200" y="110" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" fill="#585B63">設計圖怎麼畫，機器就怎麼做</text>
+ <rect x="120" y="150" width="160" height="150" fill="none" stroke="#F2803C" stroke-width="3"/>
+ <path d="M 120 176 L 146 176 L 146 150" fill="none" stroke="#F2803C" stroke-width="1.5"/>
+ <text x="158" y="192" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" fill="#F2803C">90°</text>
+ <text x="200" y="338" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" fill="#FFFFFF">內角是尖的直角</text>
+ <text x="200" y="364" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" fill="#585B63">圖面上畫得出來</text>
+
+ <text x="600" y="82" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="19" fill="#2F7DE1">實際銑出來</text>
+ <text x="600" y="110" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" fill="#585B63">用直徑 6 公釐的銑刀</text>
+ <rect x="520" y="150" width="160" height="150" rx="30" ry="30" fill="none" stroke="#2F7DE1" stroke-width="3"/>
+ <circle cx="550" cy="180" r="30" fill="none" stroke="#9A8DFF" stroke-width="2" stroke-dasharray="4 4"/>
+ <circle cx="550" cy="180" r="3" fill="#9A8DFF"/>
+ <line x1="550" y1="180" x2="529" y2="159" stroke="#FFFFFF" stroke-width="1.5"/>
+ <text x="592" y="176" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" fill="#9A8DFF">R3</text>
+ <text x="550" y="246" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" fill="#9A8DFF">銑刀</text>
+ <text x="600" y="338" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" fill="#FFFFFF">內角是圓角，半徑 3 公釐</text>
+ <text x="600" y="364" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" fill="#585B63">剛好是刀的一半（6÷2）</text>
+
+ <text x="400" y="424" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" fill="#585B63">外角反而可以是尖的：刀走在材料外面，圓的那一側被切掉了</text>
+</svg>

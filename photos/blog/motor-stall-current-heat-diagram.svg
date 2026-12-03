@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+  <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+  <text x="400" y="40" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="25" fill="#FFFFFF">卡住不動的馬達，不是在休息</text>
+  <text x="400" y="66" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#585B63">左：一般的直覺　｜　右：規格表上的實際曲線</text>
+
+  <rect x="35" y="88" width="340" height="330" rx="10" fill="none" stroke="#585B63" stroke-width="1.5"/>
+  <text x="205" y="118" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="18" fill="#F2803C">一般會以為</text>
+  <rect x="268" y="150" width="20" height="140" fill="#585B63"/>
+  <rect x="120" y="190" width="140" height="60" rx="8" fill="#F2803C"/>
+  <circle cx="152" cy="258" r="16" fill="#585B63"/>
+  <circle cx="228" cy="258" r="16" fill="#585B63"/>
+  <text x="205" y="320" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" fill="#FFFFFF">輪子不轉 ＝ 沒出力</text>
+  <text x="205" y="348" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" fill="#FFFFFF">所以應該最省電</text>
+  <text x="205" y="386" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" fill="#585B63">（這一步就錯了）</text>
+
+  <rect x="425" y="88" width="340" height="330" rx="10" fill="none" stroke="#585B63" stroke-width="1.5"/>
+  <text x="595" y="118" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="18" fill="#2F7DE1">實際上</text>
+
+  <line x1="460" y1="140" x2="460" y2="330" stroke="#585B63" stroke-width="1.5"/>
+  <line x1="460" y1="330" x2="712" y2="330" stroke="#585B63" stroke-width="1.5"/>
+  <text x="460" y="136" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63">轉速</text>
+  <text x="718" y="335" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63">扭矩</text>
+
+  <line x1="470" y1="152" x2="690" y2="320" stroke="#2F7DE1" stroke-width="3"/>
+  <circle cx="470" cy="152" r="7" fill="#2F7DE1"/>
+  <circle cx="580" cy="236" r="7" fill="#9A8DFF"/>
+  <circle cx="690" cy="320" r="7" fill="#F2803C"/>
+  <text x="484" y="150" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#2F7DE1">1</text>
+  <text x="594" y="234" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#9A8DFF">2</text>
+  <text x="664" y="312" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#F2803C">3</text>
+
+  <text x="445" y="364" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#2F7DE1">1　空轉 130 rpm ・ 0.04 A ・ 出力 0 W</text>
+  <text x="445" y="388" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#9A8DFF">2　一半轉速 ・ 出力 0.25 W（最大）</text>
+  <text x="445" y="412" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#F2803C">3　堵轉 0 rpm ・ 0.36 A ・ 全變成熱</text>
+</svg>

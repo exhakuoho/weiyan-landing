@@ -38,8 +38,24 @@ const ROUTE_META = {
     description: '兒童與青少年 3D 列印課程：Tinkercad 建模、切片參數、實機列印與後處理，基礎班與進階班，作品可帶回家。',
   },
   '/humanoid': {
-    title: 'AI 人形機器人課程｜體驗課與八堂培訓營｜微研 WEIYAN',
-    description: '一小時體驗課帶孩子拆解「AI 的身體」：舵機、關節、自由度與重心；八堂培訓營整合 3D 列印、Arduino 程式與機構組裝，做出會動的機械手臂。',
+    title: 'AI 人形機器人課程｜體驗課・PANDA 四門課・培訓營｜微研 WEIYAN',
+    description: '從一小時體驗課認識機器人，到 PANDA 九軸機器人的組裝、動作程式、感測遙控與 AI 視覺四門課，另有八堂機械手臂培訓營。',
+  },
+  '/pandabuild': {
+    title: 'PANDA 機器人組裝課｜九軸人形機器人課程｜微研 WEIYAN',
+    description: '九顆馬達、一塊控制板、一盒 3D 列印零件，分五個階段組成一台站得起來的九軸人形機器人，學會馬達校正、接線與安全規則。',
+  },
+  '/pandamotion': {
+    title: 'PANDA 動作程式課｜讓人形機器人揮手走路｜微研 WEIYAN',
+    description: '用 Arduino 程式控制九軸人形機器人，從單顆馬達歸零，到轉頭、揮手、走路與全身動作，理解角度、速度與重心。',
+  },
+  '/pandasense': {
+    title: 'PANDA 感測與遙控課｜超音波・語音・網頁控制｜微研 WEIYAN',
+    description: '用紅外線遙控、超音波、語音與電腦網頁四種方式和九軸人形機器人互動，學會把感測結果變成程式判斷。',
+  },
+  '/pandavision': {
+    title: 'PANDA AI 視覺課｜人形機器人影像辨識｜微研 WEIYAN',
+    description: '替九軸人形機器人裝上 AI 相機，完成圖卡辨識、即時影像與 OpenCV 物體輪廓三個挑戰，讓機器人看懂再行動。',
   },
   '/camp': {
     title: '高雄科技營隊與夏令營｜機器人・AI・3D 列印｜微研 WEIYAN',

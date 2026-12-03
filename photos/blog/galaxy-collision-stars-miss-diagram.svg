@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+ <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+ <text x="400" y="34" fill="#FFFFFF" font-size="21" font-weight="bold" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">星系相撞時，恆星會不會撞在一起？</text>
+ <line x1="400" y1="52" x2="400" y2="382" stroke="#585B63" stroke-width="1" stroke-dasharray="5 5"/>
+
+ <text x="200" y="76" fill="#F2803C" font-size="16" font-weight="bold" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">一般人以為的</text>
+ <text x="200" y="98" fill="#FFFFFF" font-size="14" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">恆星像撞球一樣砰砰互撞</text>
+
+ <circle cx="112" cy="168" r="17" fill="#F2803C"/>
+ <circle cx="88" cy="222" r="14" fill="#F2803C"/>
+ <circle cx="124" cy="262" r="16" fill="#F2803C"/>
+ <circle cx="70" cy="186" r="11" fill="#F2803C"/>
+ <circle cx="288" cy="170" r="16" fill="#2F7DE1"/>
+ <circle cx="312" cy="224" r="14" fill="#2F7DE1"/>
+ <circle cx="276" cy="262" r="17" fill="#2F7DE1"/>
+ <circle cx="330" cy="188" r="11" fill="#2F7DE1"/>
+
+ <path d="M200 182 L212 198 L232 192 L220 212 L238 226 L216 226 L204 246 L196 226 L172 230 L184 210 L164 198 L188 196 Z" fill="#9A8DFF"/>
+ <circle cx="200" cy="214" r="9" fill="#FFFFFF"/>
+ <path d="M196 268 L206 282 L222 278 L213 292 L228 302 L208 301 L199 314 L192 300 L174 303 L185 290 L170 281 L189 282 Z" fill="#9A8DFF"/>
+ <circle cx="198" cy="291" r="7" fill="#FFFFFF"/>
+
+ <line x1="148" y1="200" x2="176" y2="208" stroke="#F2803C" stroke-width="2.5"/>
+ <polygon points="183,210 171,204 172,214" fill="#F2803C"/>
+ <line x1="252" y1="200" x2="224" y2="208" stroke="#2F7DE1" stroke-width="2.5"/>
+ <polygon points="217,210 229,204 228,214" fill="#2F7DE1"/>
+
+ <text x="200" y="352" fill="#585B63" font-size="13" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">恆星被畫得又大又密</text>
+ <text x="200" y="370" fill="#585B63" font-size="13" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">所以「一定會撞到」</text>
+
+ <text x="600" y="76" fill="#2F7DE1" font-size="16" font-weight="bold" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">實際上是</text>
+ <text x="600" y="98" fill="#FFFFFF" font-size="14" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">恆星直接穿過，氣體才撞上</text>
+
+ <ellipse cx="560" cy="215" rx="92" ry="68" fill="#2F7DE1" fill-opacity="0.16"/>
+ <ellipse cx="648" cy="215" rx="92" ry="68" fill="#F2803C" fill-opacity="0.16"/>
+ <text x="474" y="154" fill="#585B63" font-size="12" font-family="system-ui, 'Noto Sans TC', sans-serif">氣體雲海</text>
+ <text x="694" y="154" fill="#585B63" font-size="12" font-family="system-ui, 'Noto Sans TC', sans-serif">氣體雲海</text>
+
+ <ellipse cx="604" cy="215" rx="30" ry="58" fill="#9A8DFF" fill-opacity="0.42"/>
+ <text x="604" y="310" fill="#9A8DFF" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">氣體被壓縮</text>
+ <text x="604" y="326" fill="#9A8DFF" font-size="12.5" font-weight="bold" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">新恆星誕生</text>
+ <circle cx="598" cy="196" r="3.2" fill="#FFFFFF"/>
+ <circle cx="612" cy="232" r="3.8" fill="#FFFFFF"/>
+ <circle cx="596" cy="252" r="3" fill="#FFFFFF"/>
+ <circle cx="610" cy="176" r="2.6" fill="#FFFFFF"/>
+ <circle cx="600" cy="272" r="2.8" fill="#FFFFFF"/>
+
+ <circle cx="500" cy="170" r="2.6" fill="#2F7DE1"/>
+ <circle cx="530" cy="250" r="2.2" fill="#2F7DE1"/>
+ <circle cx="548" cy="188" r="2.4" fill="#2F7DE1"/>
+ <circle cx="518" cy="212" r="2" fill="#2F7DE1"/>
+ <circle cx="562" cy="268" r="2.3" fill="#2F7DE1"/>
+ <circle cx="700" cy="178" r="2.6" fill="#F2803C"/>
+ <circle cx="668" cy="254" r="2.2" fill="#F2803C"/>
+ <circle cx="652" cy="192" r="2.4" fill="#F2803C"/>
+ <circle cx="686" cy="216" r="2" fill="#F2803C"/>
+ <circle cx="640" cy="266" r="2.3" fill="#F2803C"/>
+
+ <line x1="486" y1="128" x2="716" y2="128" stroke="#2F7DE1" stroke-width="1.6" stroke-dasharray="4 4"/>
+ <polygon points="724,128 710,122 710,134" fill="#2F7DE1"/>
+ <line x1="714" y1="286" x2="484" y2="286" stroke="#F2803C" stroke-width="1.6" stroke-dasharray="4 4"/>
+ <polygon points="476,286 490,280 490,292" fill="#F2803C"/>
+
+ <text x="600" y="352" fill="#585B63" font-size="13" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">恆星是極小的點，彼此隔得極遠</text>
+ <text x="600" y="370" fill="#585B63" font-size="13" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">兩群點互相穿過，幾乎碰不到</text>
+
+ <line x1="40" y1="392" x2="760" y2="392" stroke="#585B63" stroke-width="1"/>
+ <text x="40" y="420" fill="#FFFFFF" font-size="14.5" font-family="system-ui, 'Noto Sans TC', sans-serif">太陽到最近恆星 ＝ 自身直徑的</text>
+ <text x="262" y="420" fill="#F2803C" font-size="16" font-weight="bold" font-family="system-ui, 'Noto Sans TC', sans-serif">2,700 萬倍</text>
+ <text x="430" y="420" fill="#FFFFFF" font-size="14.5" font-family="system-ui, 'Noto Sans TC', sans-serif">銀河系到仙女座 ＝ 自身直徑的</text>
+ <text x="660" y="420" fill="#2F7DE1" font-size="16" font-weight="bold" font-family="system-ui, 'Noto Sans TC', sans-serif">24 倍</text>
+ <text x="40" y="440" fill="#585B63" font-size="12" font-family="system-ui, 'Noto Sans TC', sans-serif">數值來源：OpenStax《Astronomy 2e》28.2 節</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="左邊是直覺的垂直往下戳，只有前緣鋸齒在切，需要 21.4 牛頓；右邊是斜著往後拉，兩側鋸齒都在切，只需要 14 牛頓">
+ <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+ <text x="400" y="32" fill="#FFFFFF" font-size="21" font-weight="bold" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">同一顆牙齒，只換動作的方向</text>
+ <line x1="400" y1="50" x2="400" y2="400" stroke="#585B63" stroke-width="1" stroke-dasharray="5 5"/>
+
+ <!-- 左：直覺 -->
+ <text x="200" y="76" fill="#F2803C" font-size="17" font-weight="bold" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">一般會以為</text>
+ <text x="200" y="99" fill="#FFFFFF" font-size="15" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">張嘴往下，一口咬斷</text>
+ <line x1="200" y1="116" x2="200" y2="152" stroke="#F2803C" stroke-width="3"/>
+ <polygon points="200,160 193,148 207,148" fill="#F2803C"/>
+ <text x="222" y="140" fill="#F2803C" font-size="14" font-family="system-ui, 'Noto Sans TC', sans-serif">垂直往下戳</text>
+
+ <rect x="62" y="258" width="276" height="94" rx="6" fill="#2A2D33" stroke="#585B63" stroke-width="1"/>
+ <text x="78" y="344" fill="#585B63" font-size="12" font-family="system-ui, 'Noto Sans TC', sans-serif">明膠（代替肉）</text>
+
+ <g>
+  <path d="M 183 174 C 180 222 186 272 200 302 C 215 270 212 218 207 174 Z" fill="#F2803C"/>
+  <line x1="203" y1="188" x2="214" y2="185" stroke="#F2803C" stroke-width="2"/>
+  <line x1="205" y1="206" x2="216" y2="203" stroke="#F2803C" stroke-width="2"/>
+  <line x1="206" y1="224" x2="217" y2="222" stroke="#F2803C" stroke-width="2"/>
+  <line x1="205" y1="242" x2="216" y2="241" stroke="#F2803C" stroke-width="2"/>
+  <line x1="202" y1="260" x2="213" y2="260" stroke="#F2803C" stroke-width="2"/>
+  <line x1="185" y1="188" x2="174" y2="185" stroke="#585B63" stroke-width="2"/>
+  <line x1="183" y1="206" x2="172" y2="203" stroke="#585B63" stroke-width="2"/>
+  <line x1="182" y1="224" x2="171" y2="222" stroke="#585B63" stroke-width="2"/>
+  <line x1="183" y1="242" x2="172" y2="241" stroke="#585B63" stroke-width="2"/>
+  <line x1="185" y1="260" x2="174" y2="260" stroke="#585B63" stroke-width="2"/>
+ </g>
+ <text x="246" y="196" fill="#F2803C" font-size="13" font-family="system-ui, 'Noto Sans TC', sans-serif">前緣</text>
+ <text x="246" y="212" fill="#F2803C" font-size="13" font-family="system-ui, 'Noto Sans TC', sans-serif">在切</text>
+ <text x="120" y="196" fill="#585B63" font-size="13" text-anchor="end" font-family="system-ui, 'Noto Sans TC', sans-serif">後緣</text>
+ <text x="120" y="212" fill="#585B63" font-size="13" text-anchor="end" font-family="system-ui, 'Noto Sans TC', sans-serif">沒在切</text>
+
+ <text x="200" y="388" fill="#9A8DFF" font-size="28" font-weight="bold" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">21.4 牛頓</text>
+ <text x="200" y="416" fill="#FFFFFF" font-size="14" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">只有前緣一排鋸齒在切</text>
+ <text x="200" y="437" fill="#585B63" font-size="13" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">力氣花在把膠撐開</text>
+
+ <!-- 右：實際 -->
+ <text x="600" y="76" fill="#2F7DE1" font-size="17" font-weight="bold" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">實際量出來更省力</text>
+ <text x="600" y="99" fill="#FFFFFF" font-size="15" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">斜斜地往下又往後拉</text>
+ <line x1="563" y1="120" x2="529" y2="152" stroke="#2F7DE1" stroke-width="3"/>
+ <polygon points="523,158 524,142 537,150" fill="#2F7DE1"/>
+ <text x="575" y="142" fill="#2F7DE1" font-size="14" font-family="system-ui, 'Noto Sans TC', sans-serif">往下又往後</text>
+
+ <rect x="462" y="258" width="276" height="94" rx="6" fill="#2A2D33" stroke="#585B63" stroke-width="1"/>
+ <text x="478" y="344" fill="#585B63" font-size="12" font-family="system-ui, 'Noto Sans TC', sans-serif">明膠（代替肉）</text>
+
+ <g transform="rotate(32 600 300)">
+  <path d="M 583 172 C 580 220 586 270 600 300 C 615 268 612 216 607 172 Z" fill="#2F7DE1"/>
+  <line x1="603" y1="186" x2="614" y2="183" stroke="#2F7DE1" stroke-width="2"/>
+  <line x1="605" y1="204" x2="616" y2="201" stroke="#2F7DE1" stroke-width="2"/>
+  <line x1="606" y1="222" x2="617" y2="220" stroke="#2F7DE1" stroke-width="2"/>
+  <line x1="605" y1="240" x2="616" y2="239" stroke="#2F7DE1" stroke-width="2"/>
+  <line x1="602" y1="258" x2="613" y2="258" stroke="#2F7DE1" stroke-width="2"/>
+  <line x1="585" y1="186" x2="574" y2="183" stroke="#2F7DE1" stroke-width="2"/>
+  <line x1="583" y1="204" x2="572" y2="201" stroke="#2F7DE1" stroke-width="2"/>
+  <line x1="582" y1="222" x2="571" y2="220" stroke="#2F7DE1" stroke-width="2"/>
+  <line x1="583" y1="240" x2="572" y2="239" stroke="#2F7DE1" stroke-width="2"/>
+  <line x1="585" y1="258" x2="574" y2="258" stroke="#2F7DE1" stroke-width="2"/>
+ </g>
+ <line x1="626" y1="258" x2="600" y2="300" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5 4"/>
+ <text x="612" y="334" fill="#585B63" font-size="12" font-family="system-ui, 'Noto Sans TC', sans-serif">切出的路徑</text>
+ <text x="486" y="214" fill="#2F7DE1" font-size="13" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">兩側鋸齒</text>
+ <text x="486" y="232" fill="#2F7DE1" font-size="13" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">都在切</text>
+
+ <text x="600" y="388" fill="#9A8DFF" font-size="28" font-weight="bold" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">14 牛頓</text>
+ <text x="600" y="416" fill="#FFFFFF" font-size="14" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">少用 7.4 牛頓，約三成五</text>
+ <text x="600" y="437" fill="#585B63" font-size="13" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">動作順著牙齒彎的方向</text>
+</svg>

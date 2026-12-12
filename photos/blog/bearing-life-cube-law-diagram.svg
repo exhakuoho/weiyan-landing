@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+  <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+  <text x="400" y="38" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="23" font-weight="700">載重加倍，軸承壽命少多少？</text>
+
+  <line x1="400" y1="62" x2="400" y2="400" stroke="#585B63" stroke-width="1" stroke-dasharray="5 5"/>
+
+  <text x="205" y="88" text-anchor="middle" fill="#F2803C" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="19" font-weight="700">一般會以為</text>
+  <text x="205" y="112" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15">重一倍，壽命打對折</text>
+
+  <text x="595" y="88" text-anchor="middle" fill="#2F7DE1" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="19" font-weight="700">實際上</text>
+  <text x="595" y="112" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15">重一倍，只剩八分之一</text>
+
+  <line x1="60" y1="350" x2="745" y2="350" stroke="#585B63" stroke-width="1.5"/>
+
+  <rect x="110" y="150" width="68" height="200" fill="#F2803C" opacity="0.45"/>
+  <text x="144" y="140" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" font-weight="700">100%</text>
+  <text x="144" y="372" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15">載重 1 倍</text>
+
+  <rect x="238" y="250" width="68" height="100" fill="#F2803C"/>
+  <text x="272" y="240" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" font-weight="700">50%</text>
+  <text x="272" y="372" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15">載重 2 倍</text>
+
+  <rect x="500" y="150" width="68" height="200" fill="#2F7DE1" opacity="0.45"/>
+  <text x="534" y="140" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" font-weight="700">100%</text>
+  <text x="534" y="372" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15">載重 1 倍</text>
+
+  <rect x="628" y="325" width="68" height="25" fill="#2F7DE1"/>
+  <text x="662" y="315" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" font-weight="700">12.5%</text>
+  <text x="662" y="372" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15">載重 2 倍</text>
+
+  <text x="400" y="420" text-anchor="middle" fill="#9A8DFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="20" font-weight="700">滾珠軸承壽命 L10 =（C ÷ P）的 3 次方</text>
+  <text x="400" y="441" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14">P 變 2 倍，壽命變成 1 ÷ 2³ = 1/8</text>
+</svg>

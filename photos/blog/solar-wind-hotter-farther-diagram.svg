@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="烤火與太陽風的溫度走向對照">
+  <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+  <text x="400" y="36" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="21" font-weight="700">同樣是離熱源越來越遠，溫度走向完全相反</text>
+  <line x1="400" y1="62" x2="400" y2="404" stroke="#585B63" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- 左：一般認知 烤火 -->
+  <text x="40" y="90" fill="#F2803C" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" font-weight="700">一般認知：烤火</text>
+  <text x="40" y="113" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">熱直接輻射與傳導過來</text>
+  <line x1="62" y1="310" x2="372" y2="310" stroke="#585B63" stroke-width="1.5"/>
+  <line x1="62" y1="140" x2="62" y2="310" stroke="#585B63" stroke-width="1.5"/>
+  <text x="56" y="152" text-anchor="end" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="12">溫度</text>
+  <path d="M62 300 L72 288 L62 300 Z" fill="none"/>
+  <path d="M60 170 C 110 182, 180 228, 250 266 S 340 296, 370 302" fill="none" stroke="#F2803C" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="60" cy="170" r="6" fill="#F2803C"/>
+  <circle cx="370" cy="302" r="6" fill="#F2803C"/>
+  <text x="78" y="166" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">最燙</text>
+  <text x="366" y="292" text-anchor="end" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">涼了</text>
+  <text x="217" y="332" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">離火越遠 →</text>
+  <text x="217" y="372" text-anchor="middle" fill="#F2803C" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" font-weight="700">一路遞減</text>
+  <text x="217" y="394" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">能量在路上一直散掉</text>
+
+  <!-- 右：實際量到 太陽風 -->
+  <text x="428" y="90" fill="#2F7DE1" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" font-weight="700">實際量到：太陽風</text>
+  <text x="428" y="113" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">能量裝在波裡被帶著走</text>
+  <line x1="450" y1="310" x2="760" y2="310" stroke="#585B63" stroke-width="1.5"/>
+  <line x1="450" y1="140" x2="450" y2="310" stroke="#585B63" stroke-width="1.5"/>
+  <text x="444" y="152" text-anchor="end" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="12">溫度</text>
+  <path d="M452 296 C 500 286, 548 266, 596 232 S 700 166, 758 152" fill="none" stroke="#2F7DE1" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="452" cy="296" r="6" fill="#2F7DE1"/>
+  <circle cx="758" cy="152" r="6" fill="#2F7DE1"/>
+  <text x="466" y="288" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">表面 5,500°C</text>
+  <text x="752" y="142" text-anchor="end" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">約 300 萬°C</text>
+  <line x1="596" y1="232" x2="596" y2="310" stroke="#9A8DFF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="520" y="332" text-anchor="middle" fill="#9A8DFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">聲波卸貨</text>
+  <text x="676" y="332" text-anchor="middle" fill="#9A8DFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">阿耳文波卸貨</text>
+  <text x="605" y="372" text-anchor="middle" fill="#2F7DE1" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" font-weight="700">離開太陽後才變熱</text>
+  <text x="605" y="394" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">波走到半路才把能量放掉</text>
+
+  <text x="400" y="430" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">差別不在太陽比較特別，而在能量是「直接傳過去」還是「被載著走」</text>
+</svg>

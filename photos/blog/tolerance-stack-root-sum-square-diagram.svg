@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+<rect x="0" y="0" width="800" height="450" fill="#101114"/>
+<text x="400" y="36" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="21" font-weight="600" text-anchor="middle">十塊零件、每塊公差 ±0.1 公釐 → 總誤差多大？</text>
+<line x1="400" y1="58" x2="400" y2="420" stroke="#585B63" stroke-width="1" stroke-dasharray="5 5"/>
+
+<text x="200" y="80" fill="#F2803C" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" font-weight="600" text-anchor="middle">直覺：誤差全部相加</text>
+<text x="600" y="80" fill="#2F7DE1" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" font-weight="600" text-anchor="middle">實際：誤差互相抵銷</text>
+
+<g transform="translate(0,0)"><line x1="74" y1="133" x2="74" y2="107" stroke="#F2803C" stroke-width="3"/><polygon points="74,107 69,116 79,116" fill="#F2803C"/><line x1="102" y1="133" x2="102" y2="107" stroke="#F2803C" stroke-width="3"/><polygon points="102,107 97,116 107,116" fill="#F2803C"/><line x1="130" y1="133" x2="130" y2="107" stroke="#F2803C" stroke-width="3"/><polygon points="130,107 125,116 135,116" fill="#F2803C"/><line x1="158" y1="133" x2="158" y2="107" stroke="#F2803C" stroke-width="3"/><polygon points="158,107 153,116 163,116" fill="#F2803C"/><line x1="186" y1="133" x2="186" y2="107" stroke="#F2803C" stroke-width="3"/><polygon points="186,107 181,116 191,116" fill="#F2803C"/><line x1="214" y1="133" x2="214" y2="107" stroke="#F2803C" stroke-width="3"/><polygon points="214,107 209,116 219,116" fill="#F2803C"/><line x1="242" y1="133" x2="242" y2="107" stroke="#F2803C" stroke-width="3"/><polygon points="242,107 237,116 247,116" fill="#F2803C"/><line x1="270" y1="133" x2="270" y2="107" stroke="#F2803C" stroke-width="3"/><polygon points="270,107 265,116 275,116" fill="#F2803C"/><line x1="298" y1="133" x2="298" y2="107" stroke="#F2803C" stroke-width="3"/><polygon points="298,107 293,116 303,116" fill="#F2803C"/><line x1="326" y1="133" x2="326" y2="107" stroke="#F2803C" stroke-width="3"/><polygon points="326,107 321,116 331,116" fill="#F2803C"/></g>
+<g transform="translate(400,0)"><line x1="74" y1="133" x2="74" y2="107" stroke="#2F7DE1" stroke-width="3"/><polygon points="74,107 69,116 79,116" fill="#2F7DE1"/><line x1="102" y1="107" x2="102" y2="133" stroke="#9A8DFF" stroke-width="3"/><polygon points="102,133 97,124 107,124" fill="#9A8DFF"/><line x1="130" y1="133" x2="130" y2="107" stroke="#2F7DE1" stroke-width="3"/><polygon points="130,107 125,116 135,116" fill="#2F7DE1"/><line x1="158" y1="107" x2="158" y2="133" stroke="#9A8DFF" stroke-width="3"/><polygon points="158,133 153,124 163,124" fill="#9A8DFF"/><line x1="186" y1="107" x2="186" y2="133" stroke="#9A8DFF" stroke-width="3"/><polygon points="186,133 181,124 191,124" fill="#9A8DFF"/><line x1="214" y1="133" x2="214" y2="107" stroke="#2F7DE1" stroke-width="3"/><polygon points="214,107 209,116 219,116" fill="#2F7DE1"/><line x1="242" y1="107" x2="242" y2="133" stroke="#9A8DFF" stroke-width="3"/><polygon points="242,133 237,124 247,124" fill="#9A8DFF"/><line x1="270" y1="133" x2="270" y2="107" stroke="#2F7DE1" stroke-width="3"/><polygon points="270,107 265,116 275,116" fill="#2F7DE1"/><line x1="298" y1="107" x2="298" y2="133" stroke="#9A8DFF" stroke-width="3"/><polygon points="298,133 293,124 303,124" fill="#9A8DFF"/><line x1="326" y1="133" x2="326" y2="107" stroke="#2F7DE1" stroke-width="3"/><polygon points="326,107 321,116 331,116" fill="#2F7DE1"/></g>
+
+<text x="200" y="156" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" text-anchor="middle">十塊全偏同一邊，都頂到極限</text>
+<text x="600" y="156" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" text-anchor="middle">有的偏大、有的偏小，互相補掉</text>
+
+<text x="200" y="186" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="18" font-weight="600" text-anchor="middle">0.1 × 10</text>
+<text x="600" y="186" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="18" font-weight="600" text-anchor="middle">0.1 × 根號 10</text>
+
+<line x1="60" y1="205" x2="740" y2="205" stroke="#585B63" stroke-width="1"/>
+<rect x="160" y="205" width="80" height="180" fill="#F2803C"/>
+<rect x="560" y="205" width="80" height="57" fill="#2F7DE1"/>
+
+<text x="200" y="412" fill="#F2803C" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="20" font-weight="700" text-anchor="middle">±1.00 公釐</text>
+<text x="600" y="289" fill="#2F7DE1" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="20" font-weight="700" text-anchor="middle">±0.32 公釐</text>
+<text x="600" y="316" fill="#9A8DFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" font-weight="600" text-anchor="middle">比左邊小 68%</text>
+
+<text x="400" y="438" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" text-anchor="middle">兩邊的零件數完全一樣，差別只在誤差的方向（柱高按比例繪製）</text>
+</svg>

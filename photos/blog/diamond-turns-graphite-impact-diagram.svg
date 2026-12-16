@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="左邊是直覺認為鑽石最硬所以彈開，右邊是實際上一部分鑽石變成層狀石墨並把能量往兩側散開">
+ <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+ <text x="400" y="40" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="25" font-weight="bold">被高速撞到時，鑽石發生了什麼事</text>
+ <line x1="400" y1="66" x2="400" y2="420" stroke="#585B63" stroke-width="2" stroke-dasharray="7 7"/>
+
+ <text x="200" y="98" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="19">一般認知</text>
+ <text x="200" y="128" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="18">最硬的東西，撞上去會彈開</text>
+
+ <circle cx="200" cy="162" r="11" fill="#F2803C"/>
+ <line x1="200" y1="176" x2="200" y2="204" stroke="#F2803C" stroke-width="3"/>
+ <polygon points="200,214 194,202 206,202" fill="#F2803C"/>
+ <path d="M 218 158 Q 268 138 300 150" stroke="#F2803C" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/>
+ <polygon points="308,153 296,145 297,157" fill="#F2803C"/>
+
+ <g stroke="#2F7DE1" stroke-width="2.5">
+  <line x1="100" y1="240" x2="300" y2="240"/><line x1="100" y1="290" x2="300" y2="290"/><line x1="100" y1="340" x2="300" y2="340"/>
+  <line x1="100" y1="240" x2="100" y2="340"/><line x1="150" y1="240" x2="150" y2="340"/><line x1="200" y1="240" x2="200" y2="340"/>
+  <line x1="250" y1="240" x2="250" y2="340"/><line x1="300" y1="240" x2="300" y2="340"/>
+  <line x1="100" y1="240" x2="150" y2="290"/><line x1="200" y1="240" x2="250" y2="290"/>
+  <line x1="150" y1="290" x2="200" y2="340"/><line x1="250" y1="290" x2="300" y2="340"/>
+ </g>
+ <g fill="#2F7DE1">
+  <circle cx="100" cy="240" r="7"/><circle cx="150" cy="240" r="7"/><circle cx="200" cy="240" r="7"/><circle cx="250" cy="240" r="7"/><circle cx="300" cy="240" r="7"/>
+  <circle cx="100" cy="290" r="7"/><circle cx="150" cy="290" r="7"/><circle cx="200" cy="290" r="7"/><circle cx="250" cy="290" r="7"/><circle cx="300" cy="290" r="7"/>
+  <circle cx="100" cy="340" r="7"/><circle cx="150" cy="340" r="7"/><circle cx="200" cy="340" r="7"/><circle cx="250" cy="340" r="7"/><circle cx="300" cy="340" r="7"/>
+ </g>
+ <text x="200" y="382" text-anchor="middle" fill="#2F7DE1" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17">鑽石：碳排成立體骨架</text>
+ <text x="200" y="408" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16">想像中：結構完好如初</text>
+
+ <text x="600" y="98" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="19">實際發生</text>
+ <text x="600" y="128" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="18">幾微秒內，一部分變成石墨</text>
+
+ <circle cx="600" cy="162" r="11" fill="#F2803C"/>
+ <line x1="600" y1="176" x2="600" y2="200" stroke="#F2803C" stroke-width="3"/>
+ <polygon points="600,210 594,198 606,198" fill="#F2803C"/>
+
+ <g stroke="#2F7DE1" stroke-width="2.5">
+  <line x1="500" y1="240" x2="700" y2="240"/><line x1="500" y1="275" x2="700" y2="275"/>
+  <line x1="500" y1="240" x2="500" y2="275"/><line x1="550" y1="240" x2="550" y2="275"/><line x1="600" y1="240" x2="600" y2="275"/>
+  <line x1="650" y1="240" x2="650" y2="275"/><line x1="700" y1="240" x2="700" y2="275"/>
+  <line x1="500" y1="240" x2="550" y2="275"/><line x1="600" y1="240" x2="650" y2="275"/>
+ </g>
+ <g fill="#2F7DE1">
+  <circle cx="500" cy="240" r="7"/><circle cx="550" cy="240" r="7"/><circle cx="600" cy="240" r="7"/><circle cx="650" cy="240" r="7"/><circle cx="700" cy="240" r="7"/>
+  <circle cx="500" cy="275" r="7"/><circle cx="550" cy="275" r="7"/><circle cx="600" cy="275" r="7"/><circle cx="650" cy="275" r="7"/><circle cx="700" cy="275" r="7"/>
+ </g>
+ <text x="712" y="247" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15">還是</text>
+ <text x="712" y="268" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15">鑽石</text>
+
+ <g fill="#F2803C">
+  <rect x="500" y="306" width="200" height="9" rx="4.5"/>
+  <rect x="500" y="326" width="200" height="9" rx="4.5"/>
+  <rect x="500" y="346" width="200" height="9" rx="4.5"/>
+ </g>
+ <g stroke="#9A8DFF" stroke-width="2.5" fill="none">
+  <line x1="494" y1="330" x2="456" y2="330"/>
+  <line x1="706" y1="330" x2="744" y2="330"/>
+ </g>
+ <polygon points="448,330 460,324 460,336" fill="#9A8DFF"/>
+ <polygon points="752,330 740,324 740,336" fill="#9A8DFF"/>
+ <text x="600" y="382" text-anchor="middle" fill="#F2803C" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17">石墨：碳排成一層層薄片</text>
+ <text x="600" y="408" text-anchor="middle" fill="#9A8DFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16">層與層滑動，把能量散開</text>
+</svg>

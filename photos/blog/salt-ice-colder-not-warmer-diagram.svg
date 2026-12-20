@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="冰加鹽的直覺與實際對照圖">
+ <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+ <g font-family="system-ui, 'Noto Sans TC', sans-serif">
+
+  <text x="200" y="38" fill="#F2803C" font-size="20" font-weight="bold" text-anchor="middle">一般會以為</text>
+  <text x="600" y="38" fill="#2F7DE1" font-size="20" font-weight="bold" text-anchor="middle">實際上是</text>
+  <line x1="400" y1="20" x2="400" y2="330" stroke="#585B63" stroke-width="1" stroke-dasharray="6 6"/>
+
+  <!-- 左：直覺 -->
+  <g stroke="#F2803C" fill="none" stroke-width="2">
+   <path d="M70 120 L78 240 Q80 250 90 250 L160 250 Q170 250 172 240 L180 120"/>
+  </g>
+  <g fill="#F2803C" opacity="0.55">
+   <rect x="86" y="150" width="26" height="26" rx="4"/>
+   <rect x="120" y="178" width="26" height="26" rx="4"/>
+   <rect x="100" y="208" width="26" height="26" rx="4"/>
+   <rect x="136" y="140" width="22" height="22" rx="4"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.85">
+   <circle cx="95" cy="108" r="2.5"/><circle cx="112" cy="100" r="2.5"/><circle cx="130" cy="106" r="2.5"/>
+   <circle cx="148" cy="99" r="2.5"/><circle cx="163" cy="109" r="2.5"/>
+  </g>
+  <text x="125" y="88" fill="#FFFFFF" font-size="14" text-anchor="middle">撒鹽</text>
+
+  <path d="M196 185 L240 185" stroke="#585B63" stroke-width="2"/>
+  <path d="M240 185 L231 180 L231 190 Z" fill="#585B63"/>
+
+  <rect x="258" y="118" width="18" height="132" rx="9" fill="none" stroke="#585B63" stroke-width="2"/>
+  <rect x="262" y="150" width="10" height="100" fill="#F2803C"/>
+  <circle cx="267" cy="256" r="15" fill="#F2803C"/>
+  <text x="290" y="130" fill="#585B63" font-size="13">室溫</text>
+  <text x="290" y="200" fill="#585B63" font-size="13">0°C</text>
+  <path d="M310 175 L310 140" stroke="#F2803C" stroke-width="2"/>
+  <path d="M310 136 L305 146 L315 146 Z" fill="#F2803C"/>
+
+  <text x="200" y="300" fill="#FFFFFF" font-size="15" text-anchor="middle">鹽讓冰融化成水</text>
+  <text x="200" y="322" fill="#585B63" font-size="14" text-anchor="middle">所以那一杯應該慢慢變溫</text>
+
+  <!-- 右：實際 -->
+  <g stroke="#2F7DE1" fill="none" stroke-width="2">
+   <path d="M470 120 L478 240 Q480 250 490 250 L560 250 Q570 250 572 240 L580 120"/>
+  </g>
+  <g fill="#2F7DE1" opacity="0.55">
+   <rect x="486" y="150" width="26" height="26" rx="4"/>
+   <rect x="520" y="178" width="26" height="26" rx="4"/>
+   <rect x="500" y="208" width="26" height="26" rx="4"/>
+   <rect x="536" y="140" width="22" height="22" rx="4"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.85">
+   <circle cx="495" cy="108" r="2.5"/><circle cx="512" cy="100" r="2.5"/><circle cx="530" cy="106" r="2.5"/>
+   <circle cx="548" cy="99" r="2.5"/><circle cx="563" cy="109" r="2.5"/>
+  </g>
+  <text x="525" y="88" fill="#FFFFFF" font-size="14" text-anchor="middle">撒鹽</text>
+  <g stroke="#FFFFFF" stroke-width="2" opacity="0.7">
+   <line x1="464" y1="150" x2="456" y2="150"/><line x1="464" y1="176" x2="456" y2="176"/>
+   <line x1="464" y1="202" x2="456" y2="202"/><line x1="586" y1="150" x2="594" y2="150"/>
+   <line x1="586" y1="176" x2="594" y2="176"/><line x1="586" y1="202" x2="594" y2="202"/>
+  </g>
+  <text x="432" y="132" fill="#FFFFFF" font-size="13" text-anchor="middle">結霜</text>
+
+  <path d="M432 190 L466 190" stroke="#9A8DFF" stroke-width="2"/>
+  <path d="M466 190 L457 185 L457 195 Z" fill="#9A8DFF"/>
+  <path d="M618 190 L584 190" stroke="#9A8DFF" stroke-width="2"/>
+  <path d="M584 190 L593 185 L593 195 Z" fill="#9A8DFF"/>
+  <text x="525" y="282" fill="#9A8DFF" font-size="14" text-anchor="middle">熱被抽走：每融 1 公克要 334 焦耳</text>
+
+  <rect x="462" y="256" width="126" height="10" rx="3" fill="#9A8DFF" opacity="0.8"/>
+  <text x="525" y="306" fill="#585B63" font-size="14" text-anchor="middle">杯底的濕紙巾被凍住，整杯提得起來</text>
+
+  <rect x="662" y="118" width="18" height="132" rx="9" fill="none" stroke="#585B63" stroke-width="2"/>
+  <rect x="666" y="226" width="10" height="24" fill="#2F7DE1"/>
+  <circle cx="671" cy="256" r="15" fill="#2F7DE1"/>
+  <text x="694" y="200" fill="#585B63" font-size="13">0°C</text>
+  <text x="694" y="248" fill="#2F7DE1" font-size="13">零下</text>
+  <path d="M748 170 L748 228" stroke="#2F7DE1" stroke-width="2"/>
+  <path d="M748 234 L743 223 L753 223 Z" fill="#2F7DE1"/>
+
+  <!-- 下方溫度軸 -->
+  <line x1="80" y1="390" x2="740" y2="390" stroke="#585B63" stroke-width="2"/>
+  <g stroke="#585B63" stroke-width="2">
+   <line x1="80" y1="382" x2="80" y2="398"/>
+   <line x1="364" y1="378" x2="364" y2="402"/>
+   <line x1="662" y1="378" x2="662" y2="402"/>
+  </g>
+  <text x="80" y="372" fill="#585B63" font-size="13" text-anchor="middle">室溫 20°C</text>
+  <text x="364" y="372" fill="#F2803C" font-size="14" text-anchor="middle">0°C 純冰水停在這裡</text>
+  <text x="740" y="372" fill="#2F7DE1" font-size="14" text-anchor="end">−21°C 共晶點（鹽 23%）</text>
+  <path d="M380 420 L646 420" stroke="#2F7DE1" stroke-width="2"/>
+  <path d="M650 420 L640 415 L640 425 Z" fill="#2F7DE1"/>
+  <text x="513" y="440" fill="#FFFFFF" font-size="14" text-anchor="middle">加鹽後往這個方向走，再撒也不會更冷</text>
+ </g>
+</svg>

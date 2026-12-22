@@ -356,5 +356,63 @@ console.log('\n【有副檔名但不存在的路徑不可變成 soft 404】');
   check('robots.txt 仍可取得', (await get(w, spaFallback, '/robots.txt')).status, 200);
 }
 
+// ---------------------------------------------------------------------------
+// 2026-12-22 計次轉址：/ig 記一筆後轉到 IG，NFC 鑰匙圈用 /ig?src=nfc。
+console.log('\n【計次轉址 /ig】');
+{
+  const inserted = [];
+  const fakeDb = {
+    prepare(sql) {
+      return {
+        bind(...args) {
+          return {
+            async run() { inserted.push({ sql, args }); return { success: true }; },
+            async all() { return { results: [{ src: 'nfc', taps: 2, people: 1, ios: 2, android: 0, last7: 2, last: '2026-12-22T10:00:00.000Z' }] }; },
+          };
+        },
+      };
+    },
+  };
+  const env = { ...makeEnv(), LINKS_DB: fakeDb };
+  const w = await fresh();
+  const iphone = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Safari/604.1';
+  const tap = (path, ua = iphone, headers = {}) =>
+    w.fetch(new Request(ORIGIN + path, { headers: { 'user-agent': ua, ...headers } }), env);
+
+  let r = await tap('/ig?src=nfc');
+  check('/ig?src=nfc 回 302', r.status, 302);
+  check('轉到微研 IG', r.headers.get('location'), 'https://www.instagram.com/weiyan_aixsteam/');
+  check('不被快取（每次都會記到）', r.headers.get('cache-control'), 'no-store');
+  check('第一次會發訪客代號', /wy_vid=[a-f0-9-]{36}/.test(r.headers.get('set-cookie') || ''), true);
+  check('記一筆，來源 nfc、裝置 ios', JSON.stringify(inserted.at(-1)?.args.slice(0, 2).concat(inserted.at(-1)?.args[3])), '["ig","nfc","ios"]');
+
+  const vid = '11111111-2222-3333-4444-555555555555';
+  r = await tap('/ig?src=NFC', iphone, { cookie: `wy_vid=${vid}` });
+  check('舊訪客不再發新代號', r.headers.get('set-cookie'), null);
+  check('舊訪客沿用原代號、來源轉小寫', JSON.stringify(inserted.at(-1)?.args.slice(1, 3)), `["nfc","${vid}"]`);
+
+  await tap('/ig?src=<script>');
+  check('奇怪的來源記成 direct', inserted.at(-1)?.args[1], 'direct');
+  await tap('/ig');
+  check('沒帶來源記成 direct', inserted.at(-1)?.args[1], 'direct');
+
+  const before = inserted.length;
+  r = await tap('/ig?src=nfc', 'facebookexternalhit/1.1');
+  check('連結預覽機器人照樣轉址', r.status, 302);
+  check('連結預覽機器人不計次', inserted.length, before);
+  await w.fetch(new Request(ORIGIN + '/ig?src=nfc', { method: 'HEAD', headers: { 'user-agent': iphone } }), env);
+  check('HEAD 不計次', inserted.length, before);
+
+  r = await tap('/ig/stats');
+  check('/ig/stats 回 200', r.status, 200);
+  const body = await r.text();
+  check('統計頁顯示來源 nfc', body.includes('<td>nfc</td>'), true);
+  check('統計頁不被索引', r.headers.get('x-robots-tag'), 'noindex');
+
+  r = await w.fetch(new Request(ORIGIN + '/ig?src=nfc'), makeEnv());
+  check('資料庫沒綁定時仍然轉址', r.status, 302);
+  check('/igx 不是短網址，回 404', (await get(w, makeEnv(), '/igx')).status, 404);
+}
+
 console.log(`\n通過 ${pass} 項，失敗 ${fail} 項`);
 process.exit(fail ? 1 : 0);

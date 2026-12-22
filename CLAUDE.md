@@ -74,6 +74,13 @@ worker 會在執行時從 `index.html` 讀出上述結構，自動得知有哪�
 只有兩種情況要動 `_worker.js`：想替某頁寫專屬 SEO 文案（加進 `ROUTE_META`），
 或新增網域轉址規則。
 
+### 計次轉址 /ig（2026-12-22）
+
+- `https://weiyan.designjarvis.com/ig?src=nfc` 記一筆後轉到微研 IG，已寫進 NFC 鑰匙圈，**網址不能改**。
+- 換通路只改 `src`（小寫英數、`-`、`_`，32 字內），例如 QR 傳單用 `?src=qr-dm`；不用改程式。
+- 次數看 `https://weiyan.designjarvis.com/ig/stats`。資料在 D1 `weiyan-links`（Pages 綁定名 `LINKS_DB`，正式與預覽共用）。
+- 要新增別的計次短網址，在 `_worker.js` 的 `SHORT_LINKS` 加一行。
+
 ### SEO 與 AI 搜尋的自動化
 
 - worker 會依目前網址產生獨立的 title、description、Open Graph、Twitter、canonical、

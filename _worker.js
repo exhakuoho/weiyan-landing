@@ -470,6 +470,98 @@ function redirect(location, status = 308) {
 // 而且失效時完全沒有錯誤訊息。若日後要讓網址看起來乾淨，
 // 正確做法是等追蹤碼讀完之後在前端用 history.replaceState 換掉。
 
+// ---------------------------------------------------------------------------
+// 計次轉址（2026-12-22）：/ig 會記一筆再轉到微研 IG。
+// IG 本身不會告訴我們訪客從哪來，所以要先經過自己的網址記下來。
+// 寫進 NFC 的網址：https://weiyan.designjarvis.com/ig?src=nfc
+// 換成 QR 或其他通路時只要改 src，例如 ?src=qr-dm；看次數：/ig/stats
+// 資料存在 D1 資料庫 weiyan-links（Pages 專案綁定名稱 LINKS_DB）。
+const SHORT_LINKS = {
+  ig: 'https://www.instagram.com/weiyan_aixsteam/',
+};
+const BOT_UA = /bot|crawl|spider|preview|facebookexternalhit|slurp|curl|wget|python|headless/i;
+
+function cleanSrc(v) {
+  const s = (v || '').toLowerCase().trim();
+  return /^[a-z0-9_-]{1,32}$/.test(s) ? s : 'direct';
+}
+
+function deviceOf(ua) {
+  if (/iphone|ipad|ipod/i.test(ua)) return 'ios';
+  if (/android/i.test(ua)) return 'android';
+  return 'other';
+}
+
+function readVisitor(request) {
+  const m = (request.headers.get('cookie') || '').match(/(?:^|;\s*)wy_vid=([a-f0-9-]{36})/);
+  return m ? m[1] : null;
+}
+
+async function shortLink(request, env, ctx, link) {
+  const url = new URL(request.url);
+  const src = cleanSrc(url.searchParams.get('src'));
+  const ua = request.headers.get('user-agent') || '';
+  let visitor = readVisitor(request);
+  const isNew = !visitor;
+  if (isNew) visitor = crypto.randomUUID();
+
+  const headers = new Headers({
+    location: SHORT_LINKS[link],
+    'cache-control': 'no-store',
+    'x-robots-tag': 'noindex',
+    'referrer-policy': 'no-referrer',
+  });
+  if (isNew) {
+    headers.append('set-cookie',
+      `wy_vid=${visitor}; Max-Age=63072000; Path=/; Secure; HttpOnly; SameSite=Lax`);
+  }
+
+  if (request.method === 'GET' && !BOT_UA.test(ua) && env.LINKS_DB) {
+    const country = request.cf?.country || null;
+    const write = env.LINKS_DB.prepare(
+      'INSERT INTO clicks (link, src, visitor, device, country) VALUES (?, ?, ?, ?, ?)',
+    ).bind(link, src, visitor, deviceOf(ua), country).run().catch(() => {});
+    if (ctx?.waitUntil) ctx.waitUntil(write); else await write;
+  }
+  return new Response(null, { status: 302, headers });
+}
+
+function escHtml(s) {
+  return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+}
+
+async function shortLinkStats(env, link) {
+  let rows = [], days = [];
+  if (env.LINKS_DB) {
+    rows = (await env.LINKS_DB.prepare(
+      `SELECT src,
+              COUNT(*) AS taps,
+              COUNT(DISTINCT visitor) AS people,
+              SUM(device = 'ios') AS ios,
+              SUM(device = 'android') AS android,
+              SUM(ts >= strftime('%Y-%m-%dT%H:%M:%fZ', 'now', '-7 days')) AS last7,
+              MAX(ts) AS last
+         FROM clicks WHERE link = ? GROUP BY src ORDER BY taps DESC`,
+    ).bind(link).all()).results || [];
+    days = (await env.LINKS_DB.prepare(
+      `SELECT date(ts, '+8 hours') AS day, src, COUNT(*) AS taps, COUNT(DISTINCT visitor) AS people
+         FROM clicks WHERE link = ? GROUP BY day, src ORDER BY day DESC, taps DESC LIMIT 60`,
+    ).bind(link).all()).results || [];
+  }
+  const twTime = t => t ? new Date(t).toLocaleString('zh-TW', { timeZone: 'Asia/Taipei', hour12: false }) : '—';
+  const summary = rows.length ? rows.map(r => `<tr><td>${escHtml(r.src)}</td><td>${r.people}</td><td>${r.taps}</td><td>${r.last7}</td><td>${r.ios} / ${r.android}</td><td>${twTime(r.last)}</td></tr>`).join('')
+    : '<tr><td colspan="6">還沒有人點過</td></tr>';
+  const daily = days.map(d => `<tr><td>${d.day}</td><td>${escHtml(d.src)}</td><td>${d.people}</td><td>${d.taps}</td></tr>`).join('');
+  const html = `<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IG 連結次數｜微研 WEIYAN</title>
+<style>body{font-family:system-ui,sans-serif;margin:16px;color:#222}table{border-collapse:collapse;width:100%;margin:8px 0 24px}th,td{border:1px solid #ddd;padding:6px 8px;text-align:left;font-size:15px}th{background:#f3f4f6}p{color:#555;font-size:14px}</style></head>
+<body><h1>微研 IG 連結：被點了幾次</h1>
+<p>連結：weiyan.designjarvis.com/ig?src=來源 → ${escHtml(SHORT_LINKS[link])}</p>
+<table><tr><th>來源</th><th>人數</th><th>次數</th><th>近 7 天次數</th><th>iPhone / Android</th><th>最後一次（台灣時間）</th></tr>${summary}</table>
+<h2>每天</h2><table><tr><th>日期</th><th>來源</th><th>人數</th><th>次數</th></tr>${daily}</table>
+<p>人數＝不同手機瀏覽器（同一人換瀏覽器或清除資料會多算一次）；次數＝每感應一次算一次。搜尋引擎與連結預覽機器人不計入。</p></body></html>`;
+  return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
+}
+
 function notFound() {
   return new Response(
     '<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>找不到頁面｜微研 WEIYAN</title></head><body><main><h1>找不到這個頁面</h1><p><a href="/">回到微研 WEIYAN 首頁</a></p></main></body></html>',
@@ -478,7 +570,7 @@ function notFound() {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
     if (url.hostname === 'weiyan.pages.dev') {
@@ -495,6 +587,12 @@ export default {
 
     if (url.pathname.length > 1 && url.pathname.endsWith('/')) {
       return redirect(`${url.origin}${url.pathname.slice(0, -1)}${url.search}`);
+    }
+
+    const linkMatch = url.pathname.match(/^\/([a-z0-9-]+)(\/stats)?$/);
+    if (linkMatch && Object.hasOwn(SHORT_LINKS, linkMatch[1]) &&
+        (request.method === 'GET' || request.method === 'HEAD')) {
+      return linkMatch[2] ? shortLinkStats(env, linkMatch[1]) : shortLink(request, env, ctx, linkMatch[1]);
     }
 
     if (request.method !== 'GET' && request.method !== 'HEAD') {

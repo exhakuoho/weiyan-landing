@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="左右對照：一般以為每顆細胞的 DNA 都一樣長；實際上線蟲的體細胞只剩約三分之一">
+  <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+  <g font-family="system-ui, 'Noto Sans TC', sans-serif">
+    <text x="400" y="34" text-anchor="middle" font-size="21" fill="#FFFFFF">身體細胞的 DNA 可以比生殖細胞少 61%</text>
+    <line x1="400" y1="54" x2="400" y2="344" stroke="#585B63" stroke-width="1" stroke-dasharray="5 5"/>
+
+    <text x="200" y="84" text-anchor="middle" font-size="17" fill="#F2803C">一般會以為</text>
+    <text x="200" y="108" text-anchor="middle" font-size="13" fill="#585B63">每顆細胞都是同一份完整影本</text>
+    <circle cx="200" cy="148" r="19" fill="none" stroke="#F2803C" stroke-width="2"/>
+    <text x="200" y="186" text-anchor="middle" font-size="12" fill="#FFFFFF">受精卵</text>
+    <line x1="200" y1="196" x2="200" y2="216" stroke="#585B63" stroke-width="1.5"/>
+    <polygon points="200,224 196,214 204,214" fill="#585B63"/>
+    <g fill="none" stroke="#F2803C" stroke-width="1.5">
+      <rect x="110" y="236" width="56" height="50" rx="8"/>
+      <rect x="172" y="236" width="56" height="50" rx="8"/>
+      <rect x="234" y="236" width="56" height="50" rx="8"/>
+    </g>
+    <g fill="#F2803C">
+      <rect x="118" y="266" width="40" height="8" rx="4"/>
+      <rect x="180" y="266" width="40" height="8" rx="4"/>
+      <rect x="242" y="266" width="40" height="8" rx="4"/>
+    </g>
+    <text x="200" y="312" text-anchor="middle" font-size="14" fill="#FFFFFF">DNA 長度全部一樣</text>
+    <text x="200" y="334" text-anchor="middle" font-size="12" fill="#585B63">全身上下同一套</text>
+
+    <text x="600" y="84" text-anchor="middle" font-size="17" fill="#2F7DE1">實際上</text>
+    <text x="600" y="108" text-anchor="middle" font-size="13" fill="#585B63">線蟲 Auanema rhodense</text>
+    <circle cx="600" cy="148" r="19" fill="none" stroke="#2F7DE1" stroke-width="2"/>
+    <text x="600" y="186" text-anchor="middle" font-size="12" fill="#9A8DFF">胚胎 12 顆細胞時開始剪</text>
+
+    <rect x="432" y="208" width="54" height="46" rx="8" fill="none" stroke="#2F7DE1" stroke-width="1.5"/>
+    <rect x="440" y="236" width="38" height="8" rx="4" fill="#2F7DE1"/>
+    <text x="500" y="226" font-size="14" fill="#FFFFFF">生殖細胞 · 只有 2 顆</text>
+    <text x="500" y="248" font-size="12" fill="#585B63">保留全套，約 1.8 億個字母</text>
+
+    <rect x="432" y="288" width="54" height="46" rx="8" fill="none" stroke="#2F7DE1" stroke-width="1.5"/>
+    <rect x="440" y="316" width="15" height="8" rx="4" fill="#2F7DE1"/>
+    <g fill="#9A8DFF">
+      <rect x="462" y="314" width="6" height="5" rx="2"/>
+      <rect x="472" y="320" width="6" height="5" rx="2"/>
+      <rect x="464" y="326" width="6" height="5" rx="2"/>
+    </g>
+    <text x="500" y="306" font-size="14" fill="#FFFFFF">體細胞 · 身體其餘部分</text>
+    <text x="500" y="328" font-size="12" fill="#585B63">剪掉後剩約 6,000 萬個字母</text>
+
+    <line x1="40" y1="366" x2="760" y2="366" stroke="#585B63" stroke-width="1"/>
+    <text x="400" y="398" text-anchor="middle" font-size="18" fill="#9A8DFF">丟掉 61% 的 DNA，裡面只放了 3% 的基因</text>
+    <text x="400" y="424" text-anchor="middle" font-size="13" fill="#585B63">原本 7 條染色體在 28 個位置被剪開，分成 14 條</text>
+  </g>
+</svg>

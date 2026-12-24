@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="伸直與彎曲的機械手臂，把指尖往內挪一公釐所需要的手肘轉動角度比較">
+ <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+ <text x="400" y="42" fill="#FFFFFF" font-size="25" font-weight="700" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">同樣把指尖往內挪 1 公釐，手肘要轉幾度？</text>
+ <line x1="400" y1="70" x2="400" y2="400" stroke="#585B63" stroke-width="1" stroke-dasharray="5 6"/>
+
+ <text x="200" y="100" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">手臂完全伸直</text>
+ <text x="200" y="124" fill="#585B63" font-size="15" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">看起來搆得最遠、最好用</text>
+ <line x1="80" y1="215" x2="320" y2="215" stroke="#585B63" stroke-width="1" stroke-dasharray="4 5"/>
+ <line x1="90" y1="195" x2="90" y2="235" stroke="#585B63" stroke-width="2"/>
+ <line x1="90" y1="215" x2="200" y2="215" stroke="#2F7DE1" stroke-width="10" stroke-linecap="round"/>
+ <line x1="200" y1="215" x2="310" y2="215" stroke="#2F7DE1" stroke-width="10" stroke-linecap="round"/>
+ <circle cx="200" cy="215" r="9" fill="#101114" stroke="#2F7DE1" stroke-width="4"/>
+ <circle cx="310" cy="215" r="7" fill="#9A8DFF"/>
+ <text x="200" y="250" fill="#585B63" font-size="14" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">手肘</text>
+ <path d="M 330 190 L 305 190" stroke="#9A8DFF" stroke-width="3" marker-end="url(#ar)"/>
+ <text x="345" y="186" fill="#9A8DFF" font-size="15" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">1 公釐</text>
+
+ <text x="600" y="100" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">手肘彎 90 度</text>
+ <text x="600" y="124" fill="#585B63" font-size="15" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">搆得比較近，卻好控制得多</text>
+ <line x1="490" y1="245" x2="490" y2="205" stroke="#585B63" stroke-width="2"/>
+ <line x1="490" y1="245" x2="568" y2="167" stroke="#2F7DE1" stroke-width="10" stroke-linecap="round"/>
+ <line x1="568" y1="167" x2="646" y2="245" stroke="#2F7DE1" stroke-width="10" stroke-linecap="round"/>
+ <circle cx="568" cy="167" r="9" fill="#101114" stroke="#2F7DE1" stroke-width="4"/>
+ <circle cx="646" cy="245" r="7" fill="#9A8DFF"/>
+ <text x="568" y="150" fill="#585B63" font-size="14" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">手肘</text>
+ <path d="M 678 262 L 653 250" stroke="#9A8DFF" stroke-width="3" marker-end="url(#ar)"/>
+ <text x="700" y="282" fill="#9A8DFF" font-size="15" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif">1 公釐</text>
+
+ <line x1="70" y1="318" x2="730" y2="318" stroke="#585B63" stroke-width="1"/>
+ <text x="70" y="345" fill="#FFFFFF" font-size="16" font-family="system-ui, 'Noto Sans TC', sans-serif">手肘必須轉動的角度（同一比例尺）</text>
+ <rect x="70" y="360" width="265" height="26" rx="4" fill="#F2803C"/>
+ <text x="345" y="380" fill="#F2803C" font-size="19" font-weight="700" font-family="system-ui, 'Noto Sans TC', sans-serif">伸直：6.62 度</text>
+ <rect x="70" y="398" width="11" height="26" rx="3" fill="#2F7DE1"/>
+ <text x="93" y="418" fill="#2F7DE1" font-size="19" font-weight="700" font-family="system-ui, 'Noto Sans TC', sans-serif">彎 90 度：0.27 度</text>
+ <text x="470" y="418" fill="#585B63" font-size="15" text-anchor="start" font-family="system-ui, 'Noto Sans TC', sans-serif">兩段各 30 公分的手臂</text>
+ <defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+   <path d="M 0 0 L 10 5 L 0 10 z" fill="#9A8DFF"/>
+  </marker>
+ </defs>
+</svg>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img">
+<rect x="0" y="0" width="800" height="450" fill="#101114"/>
+<g font-family="system-ui, 'Noto Sans TC', sans-serif">
+<line x1="400" y1="26" x2="400" y2="400" stroke="#585B63" stroke-width="1" stroke-dasharray="4 6" opacity="0.7"/>
+<text x="202" y="44" fill="#FFFFFF" font-size="21" font-weight="600" text-anchor="middle">慢慢按：顆粒被水隔開</text>
+<text x="202" y="68" fill="#585B63" font-size="14" text-anchor="middle">水有時間流進縫隙，顆粒滑得開</text>
+<text x="598" y="44" fill="#FFFFFF" font-size="21" font-weight="600" text-anchor="middle">快速戳：水膜被擠破</text>
+<text x="598" y="68" fill="#585B63" font-size="14" text-anchor="middle">水來不及補，顆粒直接摩擦卡住</text>
+<rect x="40" y="88" width="324" height="228" rx="10" fill="#15171b" stroke="#585B63" stroke-width="2"/>
+<rect x="52" y="100" width="300" height="204" rx="6" fill="#2F7DE1" opacity="0.08"/>
+<circle cx="70" cy="150" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="70" cy="150" r="8.5" fill="#2F7DE1"/>
+<circle cx="106" cy="150" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="106" cy="150" r="8.5" fill="#2F7DE1"/>
+<circle cx="142" cy="150" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="142" cy="150" r="8.5" fill="#2F7DE1"/>
+<circle cx="250" cy="150" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="250" cy="150" r="8.5" fill="#2F7DE1"/>
+<circle cx="286" cy="150" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="286" cy="150" r="8.5" fill="#2F7DE1"/>
+<circle cx="322" cy="150" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="322" cy="150" r="8.5" fill="#2F7DE1"/>
+<circle cx="86" cy="190" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="86" cy="190" r="8.5" fill="#2F7DE1"/>
+<circle cx="122" cy="190" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="122" cy="190" r="8.5" fill="#2F7DE1"/>
+<circle cx="158" cy="190" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="158" cy="190" r="8.5" fill="#2F7DE1"/>
+<circle cx="230" cy="190" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="230" cy="190" r="8.5" fill="#2F7DE1"/>
+<circle cx="266" cy="190" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="266" cy="190" r="8.5" fill="#2F7DE1"/>
+<circle cx="302" cy="190" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="302" cy="190" r="8.5" fill="#2F7DE1"/>
+<circle cx="70" cy="230" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="70" cy="230" r="8.5" fill="#2F7DE1"/>
+<circle cx="106" cy="230" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="106" cy="230" r="8.5" fill="#2F7DE1"/>
+<circle cx="142" cy="230" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="142" cy="230" r="8.5" fill="#2F7DE1"/>
+<circle cx="250" cy="230" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="250" cy="230" r="8.5" fill="#2F7DE1"/>
+<circle cx="286" cy="230" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="286" cy="230" r="8.5" fill="#2F7DE1"/>
+<circle cx="322" cy="230" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="322" cy="230" r="8.5" fill="#2F7DE1"/>
+<circle cx="86" cy="270" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="86" cy="270" r="8.5" fill="#2F7DE1"/>
+<circle cx="122" cy="270" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="122" cy="270" r="8.5" fill="#2F7DE1"/>
+<circle cx="158" cy="270" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="158" cy="270" r="8.5" fill="#2F7DE1"/>
+<circle cx="230" cy="270" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="230" cy="270" r="8.5" fill="#2F7DE1"/>
+<circle cx="266" cy="270" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="266" cy="270" r="8.5" fill="#2F7DE1"/>
+<circle cx="302" cy="270" r="15" fill="none" stroke="#2F7DE1" stroke-width="5" opacity="0.4"/>
+<circle cx="302" cy="270" r="8.5" fill="#2F7DE1"/>
+<path d="M172 104 L172 232 Q172 252 195 252 Q218 252 218 232 L218 104 Z" fill="#9A8DFF" opacity="0.85"/>
+<text x="195" y="140" fill="#FFFFFF" font-size="14" font-weight="600" text-anchor="middle">手指</text>
+<path d="M195 268 L195 288" stroke="#9A8DFF" stroke-width="3"/>
+<path d="M188 281 L195 291 L202 281" fill="none" stroke="#9A8DFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M138 171 L112 158" stroke="#FFFFFF" stroke-width="2.5" opacity="0.8" stroke-linecap="round"/>
+<path d="M120 157 L110 157 L112 167" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M252 171 L278 158" stroke="#FFFFFF" stroke-width="2.5" opacity="0.8" stroke-linecap="round"/>
+<path d="M270 157 L280 157 L278 167" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="202" y="340" fill="#2F7DE1" font-size="15" font-weight="600" text-anchor="middle">藍色外圈＝顆粒之間那層水（潤滑）</text>
+<text x="202" y="366" fill="#FFFFFF" font-size="16" text-anchor="middle">手指一路沉到碗底</text>
+<rect x="436" y="88" width="324" height="228" rx="10" fill="#15171b" stroke="#585B63" stroke-width="2"/>
+<rect x="448" y="100" width="300" height="204" rx="6" fill="#F2803C" opacity="0.07"/>
+<rect x="563" y="104" width="70" height="48" rx="14" fill="#9A8DFF" opacity="0.9"/>
+<text x="598" y="134" fill="#FFFFFF" font-size="14" font-weight="600" text-anchor="middle">拳頭</text>
+<path d="M598 154 L598 172" stroke="#9A8DFF" stroke-width="5"/>
+<path d="M589 165 L598 176 L607 165" fill="none" stroke="#9A8DFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M655 176 L655 154" stroke="#F2803C" stroke-width="3"/>
+<path d="M648 162 L655 152 L662 162" fill="none" stroke="#F2803C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="703" y="170" fill="#F2803C" font-size="14" font-weight="600" text-anchor="middle">被擋回來</text>
+<path d="M508 196 L524 208 L540 220 L556 232 L572 244 L588 256 L604 268 L620 280" stroke="#F2803C" stroke-width="7" fill="none" opacity="0.55" stroke-linecap="round"/>
+<path d="M472 214 L488 226 L504 238 L520 250 L536 262 L552 274 L568 286" stroke="#F2803C" stroke-width="7" fill="none" opacity="0.55" stroke-linecap="round"/>
+<path d="M690 200 L674 212 L658 224 L642 236 L626 248 L610 260" stroke="#F2803C" stroke-width="7" fill="none" opacity="0.55" stroke-linecap="round"/>
+<path d="M724 228 L708 240 L692 252 L676 264 L660 276" stroke="#F2803C" stroke-width="7" fill="none" opacity="0.55" stroke-linecap="round"/>
+<circle cx="508" cy="196" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="524" cy="208" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="540" cy="220" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="556" cy="232" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="572" cy="244" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="588" cy="256" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="604" cy="268" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="620" cy="280" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="472" cy="214" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="488" cy="226" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="504" cy="238" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="520" cy="250" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="536" cy="262" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="552" cy="274" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="568" cy="286" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="690" cy="200" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="674" cy="212" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="658" cy="224" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="642" cy="236" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="626" cy="248" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="610" cy="260" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="724" cy="228" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="708" cy="240" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="692" cy="252" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="676" cy="264" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="660" cy="276" r="8.5" fill="#2F7DE1" stroke="#F2803C" stroke-width="2"/>
+<circle cx="470" cy="282" r="8.5" fill="#2F7DE1" opacity="0.45"/>
+<circle cx="492" cy="294" r="8.5" fill="#2F7DE1" opacity="0.45"/>
+<circle cx="716" cy="198" r="8.5" fill="#2F7DE1" opacity="0.45"/>
+<circle cx="736" cy="268" r="8.5" fill="#2F7DE1" opacity="0.45"/>
+<circle cx="466" cy="186" r="8.5" fill="#2F7DE1" opacity="0.45"/>
+<circle cx="730" cy="296" r="8.5" fill="#2F7DE1" opacity="0.45"/>
+<text x="598" y="206" fill="#FFFFFF" font-size="13" opacity="0.85" text-anchor="middle">沒有外圈＝水被擠光</text>
+<text x="598" y="340" fill="#F2803C" font-size="15" font-weight="600" text-anchor="middle">橘色＝顆粒直接接觸連成的鏈（摩擦 0.45）</text>
+<text x="598" y="366" fill="#FFFFFF" font-size="16" text-anchor="middle">整碗被自己卡死，裂開但不濺</text>
+<rect x="40" y="388" width="720" height="44" rx="8" fill="#1a1c21" stroke="#585B63" stroke-width="1"/>
+<text x="400" y="408" fill="#FFFFFF" font-size="15" font-weight="600" text-anchor="middle">分界不在力氣大小，在手移動的速度</text>
+<text x="400" y="426" fill="#585B63" font-size="13" text-anchor="middle">流變儀量到的臨界剪切速率約每秒 4，粗估換算到廚房約每秒 4 公分＝一秒鐘一個指節</text>
+</g>
+</svg>

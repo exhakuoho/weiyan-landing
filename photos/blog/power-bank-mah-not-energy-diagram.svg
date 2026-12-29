@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="左邊是直覺的算法，右邊是實際的能量換算">
+ <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+ <text x="196" y="38" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="20" font-weight="700" fill="#F2803C">一般人會以為</text>
+ <text x="196" y="62" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#585B63">mAh 就是電量，直接相除</text>
+
+ <rect x="56" y="86" width="280" height="56" rx="8" fill="none" stroke="#2F7DE1" stroke-width="2"/>
+ <rect x="56" y="86" width="280" height="56" rx="8" fill="#2F7DE1" opacity="0.18"/>
+ <text x="196" y="120" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">行動電源 10000mAh</text>
+
+ <path d="M196 148 L196 176" stroke="#585B63" stroke-width="2"/>
+ <path d="M196 184 L189 172 L203 172 Z" fill="#585B63"/>
+
+ <rect x="56" y="190" width="132" height="52" rx="8" fill="none" stroke="#585B63" stroke-width="2"/>
+ <text x="122" y="213" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#FFFFFF">手機電池</text>
+ <text x="122" y="232" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">5000mAh</text>
+ <rect x="204" y="190" width="132" height="52" rx="8" fill="none" stroke="#585B63" stroke-width="2"/>
+ <text x="270" y="213" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#FFFFFF">手機電池</text>
+ <text x="270" y="232" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">5000mAh</text>
+
+ <text x="196" y="290" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" fill="#585B63">10000 ÷ 5000</text>
+ <text x="196" y="334" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="32" font-weight="700" fill="#F2803C">充飽 2 次</text>
+ <text x="196" y="366" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#585B63">（實際做不到）</text>
+
+ <line x1="392" y1="80" x2="392" y2="420" stroke="#585B63" stroke-width="1" stroke-dasharray="5 6"/>
+
+ <text x="600" y="38" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="20" font-weight="700" fill="#2F7DE1">實際上是</text>
+ <text x="600" y="62" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#585B63">要先乘電壓換成能量（瓦時）</text>
+
+ <rect x="440" y="86" width="300" height="46" rx="6" fill="#2F7DE1" opacity="0.85"/>
+ <text x="452" y="115" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">10000mAh × 3.7V = 37Wh</text>
+ <text x="440" y="150" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63">電芯內部是 3.7 伏特</text>
+
+ <path d="M460 158 L460 180" stroke="#9A8DFF" stroke-width="2"/>
+ <path d="M460 188 L453 176 L467 176 Z" fill="#9A8DFF"/>
+ <text x="478" y="178" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#9A8DFF">升壓到 USB 的 5V，能量沒變</text>
+
+ <rect x="440" y="194" width="222" height="46" rx="6" fill="#2F7DE1" opacity="0.85"/>
+ <text x="452" y="223" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">7400mAh × 5V = 37Wh</text>
+ <text x="440" y="258" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#585B63">同樣的能量，換成 5V 的尺就只剩 7400</text>
+
+ <path d="M460 266 L460 288" stroke="#F2803C" stroke-width="2"/>
+ <path d="M460 296 L453 284 L467 284 Z" fill="#F2803C"/>
+ <text x="478" y="286" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" fill="#F2803C">再扣升壓損耗 10～15%</text>
+
+ <rect x="440" y="302" width="189" height="46" rx="6" fill="#F2803C" opacity="0.85"/>
+ <text x="452" y="331" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">約 6000～6500mAh</text>
+
+ <text x="600" y="386" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">只夠充飽一次多</text>
+ <text x="600" y="412" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#585B63">縮水的不是電量，是計數的單位</text>
+</svg>

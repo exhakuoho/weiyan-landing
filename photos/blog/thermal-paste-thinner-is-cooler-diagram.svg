@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="散熱膏塗厚與塗薄的對照，以及三種熱阻的計算結果">
+ <rect x="0" y="0" width="800" height="450" fill="#101114"/>
+ <text x="400" y="30" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="19" font-weight="700">散熱膏不是橋，是用來趕走空氣的填縫劑</text>
+
+ <line x1="400" y1="48" x2="400" y2="236" stroke="#585B63" stroke-width="1"/>
+
+ <text x="200" y="68" text-anchor="middle" fill="#F2803C" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" font-weight="700">一般認知：塗厚一點比較保險</text>
+ <text x="600" y="68" text-anchor="middle" fill="#2F7DE1" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" font-weight="700">實際上：膏是最窄的一段</text>
+
+ <rect x="55" y="88" width="190" height="40" fill="#3A3D45" stroke="#585B63" stroke-width="1"/>
+ <text x="150" y="113" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">散熱片　鋁 205</text>
+ <rect x="55" y="128" width="190" height="34" fill="#F2803C"/>
+ <text x="150" y="150" text-anchor="middle" fill="#101114" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13" font-weight="700">散熱膏 5.3</text>
+ <rect x="80" y="162" width="140" height="38" fill="#1C1E24" stroke="#585B63" stroke-width="1"/>
+ <text x="150" y="186" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">晶片</text>
+ <text x="262" y="149" fill="#F2803C" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="12">厚＝</text>
+ <text x="262" y="165" fill="#F2803C" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="12">橋比較粗</text>
+ <text x="200" y="224" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="12">以為膏是在幫忙導熱</text>
+
+ <rect x="455" y="88" width="190" height="40" fill="#3A3D45" stroke="#585B63" stroke-width="1"/>
+ <text x="550" y="113" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">散熱片　鋁 205</text>
+ <rect x="455" y="128" width="190" height="7" fill="#2F7DE1"/>
+ <rect x="480" y="135" width="140" height="38" fill="#1C1E24" stroke="#585B63" stroke-width="1"/>
+ <text x="550" y="159" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">晶片</text>
+ <line x1="645" y1="131" x2="672" y2="131" stroke="#2F7DE1" stroke-width="1"/>
+ <text x="676" y="127" fill="#2F7DE1" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="12">膏 5.3</text>
+ <text x="676" y="143" fill="#2F7DE1" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="12">薄到填滿</text>
+ <text x="550" y="196" text-anchor="middle" fill="#9A8DFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="12">縫裡原本的空氣 0.024</text>
+ <text x="600" y="224" text-anchor="middle" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="12">膏比銅差 76 倍，比空氣好 221 倍</text>
+
+ <line x1="40" y1="252" x2="760" y2="252" stroke="#585B63" stroke-width="1"/>
+ <text x="40" y="282" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" font-weight="700">同一顆 1 公分見方的晶片，熱阻＝厚度÷導熱率÷面積</text>
+
+ <rect x="40" y="298" width="92" height="22" fill="#2F7DE1"/>
+ <text x="144" y="314" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">膏 0.04 公釐　→　0.076 度每瓦（10 瓦時付 0.76 度）</text>
+
+ <rect x="40" y="334" width="184" height="22" fill="#F2803C"/>
+ <text x="236" y="350" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">膏 0.4 公釐（十倍厚）　→　0.76 度每瓦（付 7.6 度）</text>
+
+ <rect x="40" y="370" width="276" height="22" fill="#9A8DFF"/>
+ <text x="328" y="386" fill="#FFFFFF" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="13">空氣 0.04 公釐　→　16.7 度每瓦（要 167 度才推得動）</text>
+
+ <text x="40" y="422" fill="#585B63" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="11">導熱率單位 W/(m·K)：銅 401、鋁 205、散熱膏 5.3～8.5、空氣 0.024。色塊長度僅示意，非等比例。</text>
+</svg>

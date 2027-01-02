@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="水杯透鏡的左右對照圖">
+<rect width="800" height="450" fill="#101114"/>
+<text x="400" y="44" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="23" fill="#FFFFFF">同一個杯子、同一支箭頭，紙的遠近決定它朝哪邊</text>
+<rect x="30" y="80" width="355" height="290" rx="14" fill="#16181c" stroke="#2F7DE1" stroke-width="2"/>
+<text x="207" y="114" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="19" fill="#2F7DE1">紙貼著杯子</text>
+<rect x="128" y="170" width="62" height="78" rx="4" fill="#1d2026" stroke="#585B63" stroke-width="2"/>
+<line x1="140" y1="209" x2="168" y2="209" stroke="#FFFFFF" stroke-width="3"/>
+<polygon points="180,209 166,201 166,217" fill="#FFFFFF"/>
+<text x="159" y="266" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#585B63">紙上的箭頭</text>
+<rect x="215" y="158" width="48" height="112" rx="6" fill="#1b2a3d" stroke="#9A8DFF" stroke-width="2"/>
+<rect x="219" y="176" width="40" height="90" rx="4" fill="#2F7DE1" opacity="0.38"/>
+<text x="239" y="292" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#9A8DFF">水杯</text>
+<path d="M 306 209 Q 332 188 358 209 Q 332 230 306 209 Z" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="332" cy="209" r="7" fill="#FFFFFF"/>
+<text x="332" y="253" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#585B63">眼睛</text>
+<line x1="263" y1="209" x2="302" y2="209" stroke="#585B63" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="190" y1="143" x2="215" y2="143" stroke="#585B63" stroke-width="1.5"/>
+<line x1="190" y1="136" x2="190" y2="150" stroke="#585B63" stroke-width="1.5"/>
+<line x1="215" y1="136" x2="215" y2="150" stroke="#585B63" stroke-width="1.5"/>
+<text x="202" y="131" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" fill="#585B63">很近</text>
+<line x1="151" y1="322" x2="241" y2="322" stroke="#2F7DE1" stroke-width="7"/>
+<polygon points="265,322 237,307 237,337" fill="#2F7DE1"/>
+<text x="207" y="358" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" fill="#FFFFFF">方向沒變，而且放大</text>
+<rect x="415" y="80" width="355" height="290" rx="14" fill="#16181c" stroke="#F2803C" stroke-width="2"/>
+<text x="592" y="114" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="19" fill="#F2803C">紙往後拉開</text>
+<rect x="440" y="170" width="62" height="78" rx="4" fill="#1d2026" stroke="#585B63" stroke-width="2"/>
+<line x1="452" y1="209" x2="480" y2="209" stroke="#FFFFFF" stroke-width="3"/>
+<polygon points="492,209 478,201 478,217" fill="#FFFFFF"/>
+<text x="471" y="266" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#585B63">紙上的箭頭</text>
+<rect x="600" y="158" width="48" height="112" rx="6" fill="#1b2a3d" stroke="#9A8DFF" stroke-width="2"/>
+<rect x="604" y="176" width="40" height="90" rx="4" fill="#2F7DE1" opacity="0.38"/>
+<text x="624" y="292" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#9A8DFF">水杯</text>
+<path d="M 691 209 Q 717 188 743 209 Q 717 230 691 209 Z" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="717" cy="209" r="7" fill="#FFFFFF"/>
+<text x="717" y="253" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="14" fill="#585B63">眼睛</text>
+<line x1="648" y1="209" x2="687" y2="209" stroke="#585B63" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="502" y1="143" x2="600" y2="143" stroke="#585B63" stroke-width="1.5"/>
+<line x1="502" y1="136" x2="502" y2="150" stroke="#585B63" stroke-width="1.5"/>
+<line x1="600" y1="136" x2="600" y2="150" stroke="#585B63" stroke-width="1.5"/>
+<text x="551" y="131" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" fill="#585B63">拉遠</text>
+<line x1="648" y1="322" x2="558" y2="322" stroke="#F2803C" stroke-width="7"/>
+<polygon points="534,322 562,307 562,337" fill="#F2803C"/>
+<text x="592" y="358" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="16" fill="#FFFFFF">左右顛倒</text>
+<text x="400" y="408" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="17" fill="#9A8DFF">翻與不翻的那條界線＝這個杯子的焦距（從紙量到杯子中心）</text>
+<text x="400" y="434" text-anchor="middle" font-family="system-ui, 'Noto Sans TC', sans-serif" font-size="15" fill="#FFFFFF">翻的是左右，不是上下——水平的箭頭會掉頭，就是證據</text>
+</svg>
